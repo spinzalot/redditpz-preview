@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · RPZ Challenges</title>
+<style>
+  body { font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; color:#1d1d1f; background:#fafafa; margin:0; line-height:1.55; }
+  main { max-width:680px; margin:0 auto; padding:24px 18px 48px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  h2 { font-size:17px; margin:28px 0 6px; }
+  p, li { font-size:15px; }
+  ul { padding-left:20px; margin:6px 0; }
+  .muted { color:#6e6e73; font-size:14px; }
+  a { color:#c8102e; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy</h1>
+  <p class="muted">RPZ Challenges · last updated December 5, 2026</p>
+
+  <p>RPZ Challenges is a free, volunteer-run tracker for riders in the RedditPZ community. It is not made by,
+  sponsored by or affiliated with Peloton, Strava, Discord or Reddit. This page says what it keeps, who can see it, and how to remove it.</p>
+
+  <p><b>No passwords, ever.</b> The app never asks for, sees or stores a password for anything: not Peloton, Strava,
+  Discord, Google or Reddit. You sign in on Discord's or Google's own page, connect Strava on Strava's own page, and
+  Rides Sync uses the Peloton sign-in already open in your own browser, on Peloton's page.</p>
+
+  <h2>What we keep</h2>
+  <ul>
+    <li><b>Your sign-in:</b> which service you signed in with (Discord or Google), its account ID and your display name.
+      Accounts made before November 2026 also have the email address they first signed in with.</li>
+    <li><b>Your Peloton username</b>, and your Discord user ID if you add one.</li>
+    <li><b>Your rides of challenge classes:</b> from the workouts file you choose to sync, the date, time and class of each
+      cycling ride. Your browser trims the file before sending it; nothing else in it is kept.</li>
+    <li><b>Your choices in the app:</b> friends, who can see you as a buddy, classes you mark done by hand, and your
+      In / Maybe / Out for group rides.</li>
+    <li><b>Saved power, only if you turn it on</b> (see below): the power, cadence and heart rate of your last 5 rides.</li>
+    <li><b>Feedback you send</b> (Settings ⚙ › Feedback): your note, your Peloton username, and what the app was showing
+      (the challenge, your kind of device and browser, when you last synced). App admins read it, and it may also be posted
+      to a private channel in the app admin's Discord. To have a note deleted, ask in Discord or send another note.</li>
+  </ul>
+
+  <h2>Saved power</h2>
+  <p>Saved power is optional and off until you turn it on (Settings ⚙ › Graphs › From Peloton). It lets you see your own power on
+    ride graphs without Strava.</p>
+  <ul>
+    <li><b>Kept:</b> for your last 5 cycling classes, your power, cadence and heart rate (one reading every 5 seconds),
+      your FTP for that ride, the class and when you rode it. Rides Sync reads them from Peloton in your own browser,
+      using your Peloton sign-in on Peloton's page; your Peloton sign-in never reaches this app. To know whether to read
+      them, Rides Sync asks this app whether Saved power is on for your Peloton username; the answer is only yes or no.</li>
+    <li><b>Only the last 5:</b> when a newer ride is saved, the oldest is deleted.</li>
+    <li><b>Only you see it.</b> It's never shown to other riders or admins, shared, or sold.</li>
+    <li><b>Turn it off any time:</b> turning it off deletes every saved ride at once.</li>
+    <li><b>Max heart rate, on your device only:</b> Rides Sync also hands the app the max heart rate Peloton uses for your
+      heart-rate zones (yours if you set one in Peloton, otherwise its estimate from your birthday), whether or not Saved
+      power is on. The app keeps it only in your browser to shade the zones on your graphs; it's never sent to or stored
+      on the app's server. A max you type yourself replaces it.</li>
+  </ul>
+
+  <h2>Strava</h2>
+  <p>Connecting Strava is optional. It lets you see your own power on ride graphs.</p>
+  <ul>
+    <li><b>Kept:</b> the access keys Strava gives us for your account, your Strava name, and your FTP if you've set one.</li>
+    <li><b>Not kept:</b> your Strava activities. When you open a ride graph, the app asks Strava for that one ride,
+      shows it to you, and doesn't store it. That includes your power, heart rate and cadence for that ride.
+      <b>Recent rides</b> works the same way: the app asks Strava for your latest rides' names and times to list them,
+      shows them to you, and doesn't store them.</li>
+    <li><b>Max heart rate</b> (if you enter one for heart-rate zones) stays on your device; it isn't sent to us.</li>
+    <li><b>Only you see it.</b> Your Strava data is never shown to other riders, shared with anyone, sold, or used to
+      train AI. If you copy or share a graph image yourself, that's your choice.</li>
+    <li><b>Disconnect any time:</b> Settings ⚙ › Graphs › From Strava › Disconnect deletes the keys. You can also remove access from
+      Strava under <a href="https://www.strava.com/settings/apps" target="_blank" rel="noopener">Settings › My Apps</a>.</li>
+  </ul>
+
+  <h2>Who sees what</h2>
+  <ul>
+    <li><b>Your progress</b> is yours. In the buddy finder, other riders see your Peloton username and which classes you
+      still need only if you allow it (Settings ⚙ › Buddies › Who can see me: Everyone, Friends or Just me).</li>
+    <li><b>Group rides:</b> if you answer In or Maybe, other signed-in riders see your Peloton username on that ride.</li>
+    <li><b>Usage counts:</b> to keep running costs in check, the app counts requests per day for each feature and how many
+      riders used it each day. It notes which riders were active on a day (no ride data) and deletes those notes after 60 days;
+      admins see only the totals.</li>
+    <li><b>App admins</b> (currently spinzalot and SourdoughBagels) can see which Peloton usernames have connected Strava and which sign-in services (Discord, Google) each rider uses, with the date each was added. They can't see your Strava name, activities or keys, your saved power, or your email.</li>
+  </ul>
+
+  <h2>Where it lives</h2>
+  <p>The app runs on Cloudflare (Workers and the D1 database). Nothing is sold, and there are no ads or tracking: the only counts kept are the daily usage totals described above, for planning costs.</p>
+
+  <h2>Removing your data</h2>
+  <p>To have your account and everything above deleted, message <b>spinzalot</b> in the RedditPZ Discord.</p>
+</main>
+</body>
+</html>
